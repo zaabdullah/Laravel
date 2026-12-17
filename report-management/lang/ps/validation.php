@@ -1,0 +1,42 @@
+<?php
+
+return [
+    'accepted' => 'د :attribute منل اړین دي.',
+    'array' => ':attribute باید د لېست په بڼه وي.',
+    'email' => ':attribute باید یو معتبر برېښنالیک وي.',
+    'file' => ':attribute باید یو معتبر فایل وي.',
+    'in' => 'د :attribute ټاکل شوی ارزښت ناسم دی.',
+    'max' => [
+        'array' => ':attribute باید تر :max زیات توکي ونه لري.',
+        'file' => ':attribute باید تر :max کیلوبایټ زیات نه وي.',
+        'numeric' => ':attribute باید تر :max زیات نه وي.',
+        'string' => ':attribute باید تر :max توري زیات نه وي.',
+    ],
+    'mimes' => ':attribute باید د دې ډولونو له ډلې وي: :values.',
+    'min' => [
+        'array' => ':attribute باید لږ تر لږه :min توکي ولري.',
+        'file' => ':attribute باید لږ تر لږه :min کیلوبایټ وي.',
+        'numeric' => ':attribute باید لږ تر لږه :min وي.',
+        'string' => ':attribute باید لږ تر لږه :min توري ولري.',
+    ],
+    'required' => 'د :attribute ډکول اړین دي.',
+    'required_if' => 'کله چې :other :value وي، د :attribute ډکول اړین دي.',
+    'string' => ':attribute باید متن وي.',
+    'unique' => 'دا :attribute مخکې ثبت شوی دی.',
+    'attributes' => [
+        'activities' => 'فعالیتونه',
+        'attachments' => 'ضمیمې',
+        'challenges' => 'ستونزې او ننګونې',
+        'decision' => 'پرېکړه',
+        'email' => 'برېښنالیک',
+        'name' => 'نوم',
+        'notes' => 'یادښت',
+        'password' => 'پټنوم',
+        'period' => 'راپوریزه موده',
+        'recommendations' => 'وړاندیزونه',
+        'search' => 'لټون',
+        'status' => 'حالت',
+        'summary' => 'لنډیز',
+        'title' => 'د راپور عنوان',
+    ],
+];

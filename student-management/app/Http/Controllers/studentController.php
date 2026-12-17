@@ -2,27 +2,36 @@
 
 namespace App\Http\Controllers;
 
+use App\Models\student;
 
 use Illuminate\Http\Request;
 
 class studentController extends Controller
 {
+    public function index()
+{
+    $students = student::all();
+
+    return view('student.index', compact('students'));
+}
    public function create(){
     return view('student.create');
    }
    public function store(Request $request)
 {
-    $student = new student();
+    $validated = $request->validate([
+        'Name' => ['required', 'string', 'max:255'],
+        'FatherName' => ['required', 'string', 'max:255'],
+        'Email' => ['required', 'email', 'max:255', 'unique:student,Email'],
+        'Phone' => ['required', 'string', 'max:255'],
+        'job' => ['required', 'string', 'max:255'],
+        'Address' => ['required', 'string'],
+    ]);
 
-    $student->Name = $request->Name;
-    $student->FatherName = $request->FatherName;
-    $student->Email = $request->Email;
-    $student->Phone = $request->Phone;
-    $student->job = $request->job;
-    $student->Address = $request->Address;
+    student::create($validated);
 
-    $student->save();
-
-    return "Student Saved Successfully!";
+    return redirect()
+        ->route('student.create')
+        ->with('success', 'Student saved successfully.');
 }
 }

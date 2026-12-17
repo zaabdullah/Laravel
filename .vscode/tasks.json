@@ -1,0 +1,17 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Serve report management app",
+			"type": "shell",
+			"command": "bash",
+			"args": [
+				"-lc",
+				"cd report-management && php artisan serve --host 0.0.0.0 --port 8000"
+			],
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}
